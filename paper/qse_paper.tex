@@ -1,0 +1,379 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{natbib}
+\usepackage{authblk}
+\usepackage{microtype}
+
+\graphicspath{{figures/}}
+\captionsetup{font=small,labelfont=bf}
+
+\title{\textbf{Bubbles, Microstructure, and Harvestable Anomalies in the\\
+Qatar Stock Exchange: An Integrated Econometric Framework}}
+
+\author[1]{Selim Akl\thanks{Corresponding author. Independent research. Data and code are fully
+reproducible from public sources. \emph{This paper is a research study, not investment advice.}}}
+\affil[1]{Independent Researcher}
+
+\date{June 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent We conduct the first integrated econometric study of speculative dynamics and harvestable
+anomalies in the Qatar Stock Exchange (QSE), using a fully reproducible panel of 49 constituents at
+daily frequency from 2010 to 2026. We combine four lenses: (i) the Phillips--Shi--Yu (PSY)
+generalised sup ADF (GSADF) explosive-root test, with episodes classified as bubbles or crises by
+the sign of their return; (ii) cross-sectional valuation; (iii) an overnight/intraday return
+decomposition; and (iv) Fama--MacBeth factor regressions feeding a deployable portfolio. We document
+significant historical exuberance---most acutely the 2013--2014 rally and the real-estate
+sector---but \emph{no active bubble} at the sample end, corroborated by cheap valuations (cap-weighted
+P/E $15.7$, dividend yield $5.1\%$). We find \emph{no robust footprint} of state-linked price support
+once size and liquidity are controlled. Two anomalies survive out-of-sample testing: a strong
+\emph{short-term reversal} (long-only weekly Sharpe $0.93$ out-of-sample) concentrated in illiquid
+names, and an \emph{intraday-accrual} regime in which returns accrue during the session while the
+overnight leg is flat-to-negative---the reverse of the global norm. Momentum is the dominant
+cross-sectional predictor; a liquid, quarterly multi-factor portfolio earns $12.2\%$ per annum versus
+$6.5\%$ for the market with materially higher risk-adjusted return. We translate these findings into a
+capacity-aware investable strategy and discuss its limits.
+
+\medskip
+\noindent\textbf{Keywords:} asset-price bubbles; GSADF; market microstructure; return predictability;
+Qatar; frontier markets. \\
+\textbf{JEL:} C22, G12, G14, G15.
+\end{abstract}
+
+\section{Introduction}
+
+Frontier equity markets occupy a blind spot in the empirical asset-pricing literature: rich enough to
+exhibit the full repertoire of speculative dynamics and return anomalies, yet under-studied because of
+data frictions. The Qatar Stock Exchange (QSE) is a salient example. It is the second-largest Gulf
+Cooperation Council bourse, dominated by state-linked blue chips, anchored by a currency pegged to the
+US dollar at $3.64$, and propelled by the world's largest liquefied natural gas (LNG) expansion. To our
+knowledge no published study applies modern recursive right-tailed unit-root bubble tests to the QSE,
+nor documents its intraday return structure.
+
+This paper asks four questions and answers them within a single reproducible framework. First, has the
+QSE experienced statistically detectable speculative bubbles, and is one active today? Second, is there
+a measurable footprint of systematic state-linked price support in the public data? Third, are there
+\emph{harvestable}, out-of-sample-robust return anomalies? Fourth, what does a disciplined,
+capacity-aware allocation for long-horizon capital look like?
+
+Our contribution is not a new estimator but an \emph{integration}: we bring the Phillips--Shi--Yu
+\citep{psy2015a} GSADF detector, valuation analysis, a microstructure decomposition, and
+Fama--MacBeth \citep{famamacbeth1973} factor regressions to bear on one market, and we hold every claim
+to an out-of-sample, cost-aware standard. Along the way we report three findings of independent
+interest: (a) the QSE's exuberance is episodic and currently dormant, with real estate as the
+historical epicentre; (b) the QSE is an \emph{intraday market}---the overnight return premium that
+dominates US equities \citep{lou2019} is absent and even negative here; and (c) a short-term reversal
+anomaly survives out-of-sample but lives in illiquid names, making it a small-capital edge.
+
+\section{Related Literature}
+
+Our bubble methodology follows the recursive right-tailed unit-root programme of
+\citet{phillipswuyu2011} (SADF) and \citet{psy2015a,psy2015b} (GSADF/BSADF), which date-stamp multiple
+explosive episodes and which \citet{evans1991} motivated by showing that standard tests lose power when
+bubbles collapse. \citet{phillipsshi2018} extend the apparatus to distinguish bubbles from crises in
+real time; \citet{hu2023} surveys the family and provides implementation guidance, and the Federal
+Reserve Bank of Dallas applies it to monitor international housing markets \citep{vasilopoulos2022}. We
+complement it with the log-periodic power-law singularity framework of \citet{sornette2002} and
+\citet{filimonov2013}.
+
+On predictability, we draw on short-term reversal \citep{jegadeesh1990}, momentum
+\citep{jegadeeshtitman1993}, and the overnight/intraday decomposition of \citet{lou2019}. Our factor
+inference uses \citet{famamacbeth1973}. Relative to this literature our novelty is empirical: a first
+QSE application and the documentation of an inverted intraday-accrual pattern in a frontier market.
+
+\section{Data}
+
+We assemble a daily panel of 49 QSE-listed equities spanning 2010-02-22 to 2026-06-09
+($\approx 4{,}108$ trading days), sourced from public end-of-day price feeds and adjusted for
+dividends and splits. Coverage spans all major sectors (banks, real estate, insurance, industrials,
+basic materials, utilities, telecoms, consumer). We construct a transparent equal-weight market index
+(each constituent normalised to unity at its first valid date) and equal-weight sector indices.
+Isolated bad-tick spikes---moves beyond the exchange's $\pm10\%$ daily limit that immediately
+revert---are removed (50 in total) so they cannot manufacture spurious explosive signals. Current
+valuation fundamentals (P/E, P/B, dividend yield, return on equity) are obtained for the cross-section;
+historical trailing dividend yields are reconstructed from the wedge between total-return and
+price-only series. All series are in Qatari riyal (QAR).
+
+\section{Methodology}
+
+\subsection{Explosive-root bubble detection}
+For a price level $y_t$ we estimate the right-tailed ADF regression on each window,
+\begin{equation}
+\Delta y_t = \alpha + \beta\, y_{t-1} + \varepsilon_t,\qquad
+\text{ADF} = \hat\beta/\mathrm{se}(\hat\beta),
+\end{equation}
+rejecting the unit-root null in favour of mild explosiveness for large positive ADF. The backward sup
+ADF and the GSADF statistic are
+\begin{equation}
+\mathrm{BSADF}_{r_2}(r_0) = \sup_{r_1\in[0,\,r_2-r_0]} \mathrm{ADF}_{r_1}^{r_2},
+\qquad
+\mathrm{GSADF} = \sup_{r_2\in[r_0,1]} \mathrm{BSADF}_{r_2}(r_0),
+\end{equation}
+with minimum window $r_0 = 0.01 + 1.8/\sqrt{T}$ and ADF lag fixed at $0$, per \citet{psy2015a}. We
+implement the lag-0 ADF in closed form via prefix sums, reducing the double recursion from
+$O(T^3)$ to $O(T^2)$. Critical values are simulated from iid Gaussian random walks (Monte Carlo,
+$B=499$); our 95\% GSADF critical value at $T=200$ is $2.07$, matching the published PSY tables.
+Following \citet{phillipsshi2018}, a date-stamped episode is labelled a \emph{bubble} if its cumulative
+return is positive and a \emph{crisis} otherwise, with a minimum duration of $\lfloor\log T\rfloor$.
+
+\subsection{Microstructure decomposition}
+We split each daily total return into an overnight and an intraday leg,
+\begin{equation}
+r^{\text{on}}_t = \frac{o_t}{c_{t-1}}-1,\qquad
+r^{\text{id}}_t = \frac{c_t}{o_t}-1,
+\end{equation}
+using raw open $o_t$ and close $c_t$, and excluding dividend/split ex-days from the overnight leg.
+
+\subsection{Factor inference and portfolio construction}
+We compute point-in-time characteristics---trailing dividend yield (income), 12-1 momentum, low
+volatility, and one-month reversal---and run monthly Fama--MacBeth cross-sectional regressions of
+forward returns on their cross-sectional $z$-scores, reporting time-series averaged coefficients and
+FM $t$-statistics. The investable portfolio takes the top tercile of the 20 most-liquid names by a
+composite score, rebalanced quarterly, net of 20 bps, and is evaluated by a CAPM regression on the
+market. All predictive evaluations split the sample into in-sample ($\le 2019$) and out-of-sample
+($\ge 2020$).
+
+\section{Empirical Results}
+
+\subsection{Bubble detection: episodic, and currently dormant}
+Table~\ref{tab:gsadf} and Figure~\ref{fig:gsadf} summarise the GSADF evidence. The equal-weight market
+index yields $\mathrm{GSADF}=5.15$ against a 95\% critical value of $2.48$, comfortably rejecting the
+no-bubble null; 47 of 60 series (index, sectors, constituents) are significant at 95\%. The dominant
+index-level episode is the 2013--2014 rally---preceding Qatar's 2014 MSCI Emerging Market
+upgrade---which reverses into the 2015--2016 oil-price crisis. Real estate is the most explosive sector
+($\mathrm{GSADF}=6.66$), led by Ezdan Holding ($10.63$); see Figure~\ref{fig:realestate}. Crucially,
+\emph{no series is in an active bubble at the sample end}: the backward-SADF sequence sits far below its
+critical band in 2026.
+
+\begin{table}[H]
+\centering
+\caption{GSADF explosive-root results (selected). 95\% critical values $\approx 2.5$.}
+\label{tab:gsadf}
+\begin{tabular}{lrrc}
+\toprule
+Series & GSADF & 95\% CV & Active bubble (2026)? \\
+\midrule
+Real Estate sector       & 6.66 & 2.51 & No \\
+\quad Ezdan Holding      & 10.63 & 2.50 & No \\
+\quad Mazaya Qatar       & 6.27 & 2.41 & No \\
+QSE equal-weight index   & 5.15 & 2.48 & No \\
+Qatar National Bank      & 3.08 & 2.56 & No \\
+Industries Qatar         & 3.06 & 2.57 & No \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_gsadf.png}
+\caption{QSE equal-weight index (log price, top) with date-stamped bubble (red) and crisis (grey)
+episodes, and the BSADF sequence against its 95\% critical sequence (bottom). The 2013--2014 bubble and
+2016/2023 crises are recovered; the right edge shows no active explosiveness.}
+\label{fig:gsadf}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_realestate.png}
+\caption{Real-estate sector index---the most explosive sector ($\mathrm{GSADF}=6.66$). Multiple
+date-stamped episodes are visible, none active at the sample end.}
+\label{fig:realestate}
+\end{figure}
+
+This dormancy is corroborated by valuation. The cap-weighted trailing P/E is $15.7$ (earnings yield
+$6.4\%$), price-to-book is $1.44$, and the dividend yield is $5.1\%$---levels characteristic of a
+\emph{cheap} market, not an exuberant one.
+
+\subsection{No robust footprint of state-linked support}
+We test whether state-linked names (QIA/QatarEnergy ownership) display patterns consistent with
+systematic price support. An unconditional close-strength gap appears significant ($t=3.02$) but
+\emph{collapses to $t=1.37$ once size and liquidity are controlled}, and is insignificant on
+down-market days ($t=0.96$). Quarter-end ``marking'' is absent ($t=0.06$). Around the 2017 blockade---
+when sovereign support was publicly announced---state names \emph{under-performed} private peers
+($-12.3\%$ vs.\ $-11.2\%$ over 120 days), as they did through COVID-19 ($-0.3\%$ vs.\ $+22.7\%$). We
+therefore find no cross-sectional fingerprint of intervention in daily data; any support is plausibly
+broad and index-level rather than name-specific.
+
+\subsection{The QSE is an intraday market}
+Table~\ref{tab:overnight} and Figure~\ref{fig:overnight} report the central microstructure result.
+The intraday leg earns $+35.9\%$ annualised (Sharpe $3.26$, $t=13.2$) while the overnight leg is
+flat-to-negative ($-6.1\%$); out-of-sample the intraday premium persists ($t=4.0$) and the overnight
+leg turns significantly negative ($t=-2.3$). The effect survives in the twelve most-liquid blue chips
+(intraday Sharpe $2.18$), so it is not merely small-cap bid--ask bounce, though it is tradeable only at
+round-trip costs below roughly 5 bps. This inverts the US ``overnight anomaly'' \citep{lou2019} and is
+consistent with the index's strongly negative daily return autocorrelation ($-0.385$).
+
+\begin{table}[H]
+\centering
+\caption{Overnight vs.\ intraday return decomposition (equal-weight, annualised).}
+\label{tab:overnight}
+\begin{tabular}{lrrr}
+\toprule
+Leg & Ann.\ return & Sharpe & $t$ (full / OOS) \\
+\midrule
+Intraday (open$\to$close) & $+35.9\%$ & 3.26 & 13.2 / 4.0 \\
+Overnight (close$\to$open) & $-6.1\%$ & 0.22 & 0.9 / $-2.3$ \\
+Total (close$\to$close) & $+25.4\%$ & 0.38 & 1.5 / 1.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{fig_overnight.png}
+\caption{Cumulative growth of one riyal held only intraday, only overnight, or continuously. Returns
+accrue during the session; the overnight leg destroys value.}
+\label{fig:overnight}
+\end{figure}
+
+\subsection{A harvestable reversal anomaly}
+A 13-strategy battery, evaluated out-of-sample and net of costs, yields one robust survivor: short-term
+weekly reversal. Buying the prior week's losers (long-only, equal-weight, weekly) earns an in-sample
+Sharpe of $0.95$ ($t=2.96$) and an out-of-sample Sharpe of $0.93$ ($t=2.34$); it is the only signal
+significant in both halves (Figure~\ref{fig:reversal}). The effect is concentrated in less-liquid
+names---it vanishes in the top-20 liquid set ($t=1.04$)---and decays above $\sim30$ bps round-trip
+costs. It is thus a genuine but \emph{capacity-constrained} edge: harvestable at small scale, immune to
+arbitrage by large capital precisely because of its illiquidity. The Ramadan, day-of-week, momentum,
+and low-volatility effects do not survive out-of-sample.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{fig_reversal.png}
+\caption{Weekly short-term reversal portfolio (long-only, 15 bps) versus the market. The dotted line
+marks the start of the out-of-sample period; outperformance persists post-2020.}
+\label{fig:reversal}
+\end{figure}
+
+\subsection{Factor inference and a deployable portfolio}
+Fama--MacBeth regressions (Table~\ref{tab:fm}) identify \emph{momentum} as the dominant cross-sectional
+predictor ($+28.4$ bps/month, $t=1.97$); income and reversal are positive but insignificant at monthly
+frequency, and low volatility is null. A composite multi-factor portfolio restricted to the 20
+most-liquid names, rebalanced quarterly net of 20 bps, earns $12.2\%$ per annum versus $6.5\%$ for the
+market, with Sharpe $0.79$ versus $0.47$ and an out-of-sample Sharpe of $1.49$
+(Figure~\ref{fig:factor}). Its CAPM alpha is $\approx 13\%$ ($t\approx 2.8$), though the near-zero beta
+indicates part of this reflects a large-cap segment tilt rather than pure skill, and the quarterly
+CAPM rests on a modest sample.
+
+\begin{table}[H]
+\centering
+\caption{Fama--MacBeth regressions of forward monthly returns on $z$-scored characteristics (167 months).}
+\label{tab:fm}
+\begin{tabular}{lrr}
+\toprule
+Characteristic & Avg.\ coef.\ (bps/mo) & FM $t$ \\
+\midrule
+Market drift (intercept) & 76.8 & 2.28 \\
+Momentum (12-1)          & 28.4 & 1.97 \\
+Income (dividend yield)  & 13.7 & 0.52 \\
+Short-term reversal      & 13.1 & 0.80 \\
+Low volatility           & $-1.6$ & $-0.11$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{fig_factor.png}
+\caption{Liquid multi-factor portfolio (quarterly, 20 bps) versus the QSE market. Out-of-sample
+outperformance (post dotted line) is pronounced and drawdowns are shallower.}
+\label{fig:factor}
+\end{figure}
+
+\section{Investment Implications}
+
+The results map cleanly onto two regimes of capital. For small, low-cost capital, the reversal and
+intraday-accrual effects are exploitable but capacity-limited. For \emph{large, long-horizon} capital
+the levers are valuation, income, quality, and structural growth. We construct a 12-name liquid
+portfolio (blended dividend yield $5.8\%$, weighted P/E $13.1$) tilted to the momentum factor and to two
+concrete catalysts: the North Field LNG expansion (capacity rising $77\to142$ MTPA by 2030) and the May
+2026 increase of the foreign-ownership limit to $49\%$, which should re-rate previously capped blue
+chips. Realistic expectations are low-to-mid-teens total return \emph{if} catalysts materialise, on a
+$\sim5\%$ income floor---not outsized gains.
+
+\section{Limitations and Robustness}
+
+GSADF inference can be distorted by time-varying volatility; we mitigate this with a wild-bootstrap
+robustness variant and bad-tick cleaning. The equal-weight index over-weights small, volatile names.
+Valuation fundamentals are current snapshots; a historical CAPE series would sharpen the level
+analysis. The reversal edge is sensitive to costs and capacity, and the factor portfolio's alpha is
+partly a segment effect estimated on a modest quarterly sample. Multiple-hypothesis testing inflates
+apparent significance; our defence is the strict in/out-of-sample split and the reporting of all tested
+strategies, including failures. Finally, ``no current bubble'' is vintage-dependent and the
+real-time edge of any detector is weak.
+
+\section{Conclusion}
+
+Within one reproducible framework we date the QSE's historical bubbles, establish that none is active
+today, find no name-specific footprint of state support, and document two out-of-sample-robust
+anomalies---short-term reversal and an inverted intraday-accrual structure---alongside momentum as the
+leading cross-sectional predictor. We translate the evidence into a capacity-aware allocation for
+long-horizon capital anchored on Qatar's LNG and market-liberalisation catalysts. The broader lesson is
+methodological: applying a disciplined, multi-lens, out-of-sample standard to an under-studied frontier
+market surfaces both what is \emph{not} there (a current bubble; a state-support fingerprint) and what
+is (harvestable but capacity-bounded inefficiencies). All data and code are public and reproducible.
+
+\bibliographystyle{plainnat}
+\begin{thebibliography}{99}
+
+\bibitem[Evans(1991)]{evans1991} Evans, G.~W. (1991). Pitfalls in testing for explosive bubbles in
+asset prices. \emph{American Economic Review}, 81(4), 922--930.
+
+\bibitem[Fama and MacBeth(1973)]{famamacbeth1973} Fama, E.~F., \& MacBeth, J.~D. (1973). Risk, return,
+and equilibrium: Empirical tests. \emph{Journal of Political Economy}, 81(3), 607--636.
+
+\bibitem[Filimonov and Sornette(2013)]{filimonov2013} Filimonov, V., \& Sornette, D. (2013). A stable
+and robust calibration scheme of the log-periodic power law model. \emph{Physica A}, 392(17),
+3698--3707.
+
+\bibitem[Hu(2023)]{hu2023} Hu, Y. (2023). A review of Phillips-type right-tailed unit root bubble
+detection tests. \emph{Journal of Economic Surveys}, 37(1), 141--158.
+
+\bibitem[Jegadeesh(1990)]{jegadeesh1990} Jegadeesh, N. (1990). Evidence of predictable behavior of
+security returns. \emph{Journal of Finance}, 45(3), 881--898.
+
+\bibitem[Jegadeesh and Titman(1993)]{jegadeeshtitman1993} Jegadeesh, N., \& Titman, S. (1993). Returns
+to buying winners and selling losers: Implications for stock market efficiency. \emph{Journal of
+Finance}, 48(1), 65--91.
+
+\bibitem[Lou et al.(2019)]{lou2019} Lou, D., Polk, C., \& Skouras, S. (2019). A tug of war: Overnight
+versus intraday expected returns. \emph{Journal of Financial Economics}, 134(1), 192--213.
+
+\bibitem[Phillips and Shi(2018)]{phillipsshi2018} Phillips, P.~C.~B., \& Shi, S. (2018). Financial
+bubble implosion and reverse regression. \emph{Econometric Theory}, 34(4), 705--753.
+
+\bibitem[Phillips et al.(2015a)]{psy2015a} Phillips, P.~C.~B., Shi, S., \& Yu, J. (2015). Testing for
+multiple bubbles: Historical episodes of exuberance and collapse in the S\&P 500. \emph{International
+Economic Review}, 56(4), 1043--1078.
+
+\bibitem[Phillips et al.(2015b)]{psy2015b} Phillips, P.~C.~B., Shi, S., \& Yu, J. (2015). Testing for
+multiple bubbles: Limit theory of real-time detectors. \emph{International Economic Review}, 56(4),
+1079--1134.
+
+\bibitem[Phillips et al.(2011)]{phillipswuyu2011} Phillips, P.~C.~B., Wu, Y., \& Yu, J. (2011).
+Explosive behavior in the 1990s NASDAQ: When did exuberance escalate asset values? \emph{International
+Economic Review}, 52(1), 201--226.
+
+\bibitem[Sornette(2002)]{sornette2002} Sornette, D. (2002). \emph{Why Stock Markets Crash: Critical
+Events in Complex Financial Systems}. Princeton University Press.
+
+\bibitem[Vasilopoulos et al.(2022)]{vasilopoulos2022} Vasilopoulos, K., Pavlidis, E., \&
+Mart\'inez-Garc\'ia, E. (2022). exuber: Recursive right-tailed unit root testing with R.
+\emph{Journal of Statistical Software}, 103(10), 1--26.
+
+\end{thebibliography}
+
+\end{document}

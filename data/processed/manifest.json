@@ -1,0 +1,461 @@
+{
+  "QETF.QA": {
+    "name": "QETF.QA",
+    "sector": "Unknown",
+    "rows": 1991,
+    "nonnull_close": 1991,
+    "start": "2018-03-06",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QNBK.QA": {
+    "name": "Qatar National Bank",
+    "sector": "Banks",
+    "rows": 4081,
+    "nonnull_close": 4081,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QIBK.QA": {
+    "name": "Qatar Islamic Bank",
+    "sector": "Banks",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "CBQK.QA": {
+    "name": "Commercial Bank of Qatar",
+    "sector": "Banks",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "MARK.QA": {
+    "name": "Masraf Al Rayan",
+    "sector": "Banks",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QIIK.QA": {
+    "name": "Qatar International Islamic Bank",
+    "sector": "Banks",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "DHBK.QA": {
+    "name": "Doha Bank",
+    "sector": "Banks",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "ABQK.QA": {
+    "name": "Ahli Bank",
+    "sector": "Banks",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "KCBK.QA": {
+    "name": "Al Khalij Commercial Bank",
+    "sector": "Banks",
+    "rows": 0,
+    "nonnull_close": 0,
+    "start": null,
+    "end": null,
+    "usable": false
+  },
+  "QFBQ.QA": {
+    "name": "Lesha Bank (QFB)",
+    "sector": "Banks",
+    "rows": 2506,
+    "nonnull_close": 2506,
+    "start": "2016-06-08",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "NLCS.QA": {
+    "name": "National Leasing (Alijarah)",
+    "sector": "Financial Services",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "DBIS.QA": {
+    "name": "Dlala Brokerage",
+    "sector": "Financial Services",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QOIS.QA": {
+    "name": "Qatar Oman Investment",
+    "sector": "Financial Services",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "IHGS.QA": {
+    "name": "Islamic Holding Group",
+    "sector": "Financial Services",
+    "rows": 3940,
+    "nonnull_close": 3940,
+    "start": "2010-10-10",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QATI.QA": {
+    "name": "Qatar Insurance",
+    "sector": "Insurance",
+    "rows": 4081,
+    "nonnull_close": 4081,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QISI.QA": {
+    "name": "Qatar Islamic Insurance",
+    "sector": "Insurance",
+    "rows": 4083,
+    "nonnull_close": 4083,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QGRI.QA": {
+    "name": "Qatar General Insurance",
+    "sector": "Insurance",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "DOHI.QA": {
+    "name": "Doha Insurance Group",
+    "sector": "Insurance",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "AKHI.QA": {
+    "name": "Al Khaleej Takaful",
+    "sector": "Insurance",
+    "rows": 4078,
+    "nonnull_close": 4078,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QLMI.QA": {
+    "name": "QLM Life & Medical Insurance",
+    "sector": "Insurance",
+    "rows": 1341,
+    "nonnull_close": 1341,
+    "start": "2021-01-13",
+    "end": "2026-06-08",
+    "usable": true
+  },
+  "BEMA.QA": {
+    "name": "Damaan Islamic Insurance (Beema)",
+    "sector": "Insurance",
+    "rows": 839,
+    "nonnull_close": 839,
+    "start": "2023-01-18",
+    "end": "2026-06-08",
+    "usable": true
+  },
+  "BRES.QA": {
+    "name": "Barwa Real Estate",
+    "sector": "Real Estate",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "ERES.QA": {
+    "name": "Ezdan Holding",
+    "sector": "Real Estate",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "UDCD.QA": {
+    "name": "United Development",
+    "sector": "Real Estate",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "MRDS.QA": {
+    "name": "Mazaya Qatar Real Estate",
+    "sector": "Real Estate",
+    "rows": 3935,
+    "nonnull_close": 3935,
+    "start": "2010-10-17",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "GISS.QA": {
+    "name": "Gulf International Services",
+    "sector": "Energy Services",
+    "rows": 4082,
+    "nonnull_close": 4082,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "IQCD.QA": {
+    "name": "Industries Qatar",
+    "sector": "Industrials",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "MPHC.QA": {
+    "name": "Mesaieed Petrochemical Holding",
+    "sector": "Basic Materials",
+    "rows": 3086,
+    "nonnull_close": 3086,
+    "start": "2014-02-25",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QAMC.QA": {
+    "name": "Qatar Aluminium Manufacturing (Qamco)",
+    "sector": "Basic Materials",
+    "rows": 1870,
+    "nonnull_close": 1870,
+    "start": "2018-12-16",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QNCD.QA": {
+    "name": "Qatar National Cement",
+    "sector": "Basic Materials",
+    "rows": 4083,
+    "nonnull_close": 4083,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QIMD.QA": {
+    "name": "Qatar Industrial Manufacturing",
+    "sector": "Industrials",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QEWS.QA": {
+    "name": "Qatar Electricity & Water",
+    "sector": "Utilities",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "AHCS.QA": {
+    "name": "Aamal Company",
+    "sector": "Industrials",
+    "rows": 4077,
+    "nonnull_close": 4077,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "MCGS.QA": {
+    "name": "Mannai Corporation",
+    "sector": "Industrials",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "GWCS.QA": {
+    "name": "Gulf Warehousing",
+    "sector": "Industrials",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QNNS.QA": {
+    "name": "Qatar Navigation (Milaha)",
+    "sector": "Industrials",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QGTS.QA": {
+    "name": "Qatar Gas Transport (Nakilat)",
+    "sector": "Energy",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "ESTH.QA": {
+    "name": "Estithmar Holding",
+    "sector": "Industrials",
+    "rows": 0,
+    "nonnull_close": 0,
+    "start": null,
+    "end": null,
+    "usable": false
+  },
+  "MEZA.QA": {
+    "name": "Meeza",
+    "sector": "Technology",
+    "rows": 693,
+    "nonnull_close": 693,
+    "start": "2023-08-23",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "ORDS.QA": {
+    "name": "Ooredoo",
+    "sector": "Telecom",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "VFQS.QA": {
+    "name": "Vodafone Qatar",
+    "sector": "Telecom",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QFLS.QA": {
+    "name": "Qatar Fuel (Woqod)",
+    "sector": "Consumer",
+    "rows": 4082,
+    "nonnull_close": 4082,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "BLDN.QA": {
+    "name": "Baladna",
+    "sector": "Consumer Staples",
+    "rows": 1613,
+    "nonnull_close": 1613,
+    "start": "2019-12-11",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "ZHCD.QA": {
+    "name": "Zad Holding",
+    "sector": "Consumer Staples",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "WDAM.QA": {
+    "name": "Widam Food",
+    "sector": "Consumer Staples",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "MCCS.QA": {
+    "name": "Mannai/Medicare Group",
+    "sector": "Healthcare",
+    "rows": 4090,
+    "nonnull_close": 4090,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "MERS.QA": {
+    "name": "Al Meera Consumer Goods",
+    "sector": "Consumer Staples",
+    "rows": 4079,
+    "nonnull_close": 4079,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QCFS.QA": {
+    "name": "Qatar Cinema & Film",
+    "sector": "Consumer",
+    "rows": 4080,
+    "nonnull_close": 4080,
+    "start": "2010-02-22",
+    "end": "2026-06-08",
+    "usable": true
+  },
+  "SIIS.QA": {
+    "name": "Salam International Investment",
+    "sector": "Industrials",
+    "rows": 4102,
+    "nonnull_close": 4102,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QGMD.QA": {
+    "name": "Qatar German Medical Devices",
+    "sector": "Healthcare",
+    "rows": 4082,
+    "nonnull_close": 4082,
+    "start": "2010-02-22",
+    "end": "2026-06-09",
+    "usable": true
+  },
+  "QATR.QA": {
+    "name": "Al Rayan Qatar ETF",
+    "sector": "ETF",
+    "rows": 1984,
+    "nonnull_close": 1984,
+    "start": "2018-03-21",
+    "end": "2026-06-09",
+    "usable": true
+  }
+}
